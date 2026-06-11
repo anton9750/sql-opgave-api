@@ -1,0 +1,12 @@
+{
+  "name": "webshop-workspace",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "install:all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "db:generate": "cd backend && npx prisma generate",
+    "dev:backend": "cd backend && node server.js",
+    "dev:frontend": "cd frontend && npx vite"
+  }
+}
